@@ -1,0 +1,9 @@
+assignment_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+_env
+*.key
+.DS_Store
